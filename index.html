@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kona Chandusri | Backend Software Engineer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: #0f172a; color: #e2e8f0; line-height: 1.6; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 960px; margin: 0 auto; padding: 24px 20px; }
+    header { padding: 48px 0 32px; border-bottom: 1px solid #1e293b; }
+    h1 { font-size: 2.4rem; color: #f8fafc; margin-bottom: 8px; }
+    .subtitle { font-size: 1.15rem; color: #94a3b8; margin-bottom: 16px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+    .btn { background: #1e293b; color: #f8fafc; padding: 8px 14px; border-radius: 6px; border: 1px solid #334155; font-size: 0.9rem; }
+    .btn:hover { background: #38bdf8; color: #0f172a; text-decoration: none; border-color: #38bdf8; }
+    section { padding: 32px 0; border-bottom: 1px solid #1e293b; }
+    h2 { font-size: 1.5rem; color: #38bdf8; margin-bottom: 18px; }
+    .card { background: #1e293b; padding: 18px 20px; border-radius: 10px; margin-bottom: 16px; border: 1px solid #334155; }
+    .card h3 { color: #f8fafc; font-size: 1.15rem; margin-bottom: 4px; }
+    .meta { color: #94a3b8; font-size: 0.88rem; margin-bottom: 10px; }
+    .card ul { padding-left: 18px; color: #cbd5e1; font-size: 0.95rem; }
+    .card li { margin-bottom: 6px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag { background: #0f172a; color: #38bdf8; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; border: 1px solid #334155; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    footer { text-align: center; padding: 28px 0; color: #64748b; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kona Chandusri</h1>
+      <p class="subtitle">Backend Software Engineer | B.Tech CSE (2027) | Python, FastAPI, Java & Distributed Systems</p>
+      <p class="meta">Hyderabad, India &bull; +91-6305570851 &bull; konachandusri7@gmail.com</p>
+      <div class="links">
+        <a class="btn" href="https://github.com/chandusri01" target="_blank">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/kona-chandu-sri-899993360" target="_blank">LinkedIn</a>
+        <a class="btn" href="mailto:konachandusri7@gmail.com">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Software Development Engineer Intern — Cognifyz Technologies</h3>
+        <p class="meta">Jan 2026 – Mar 2026 &bull; Hyderabad, India (Remote)</p>
+        <ul>
+          <li>Refactored backend Python and Java API modules, optimizing PostgreSQL indexing to decrease database query response times by 40%.</li>
+          <li>Automated build and deployment workflows with GitHub Actions and Docker, reducing release cycle overhead by 35%.</li>
+          <li>Authored API technical documentation and OpenAPI schemas, cutting developer onboarding time by 30%.</li>
+          <li>Conducted structured code reviews and developed unit tests, resolving 12 critical defects prior to production deployments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Live GitHub Microservices</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Auth & IdP Microservice</h3>
+          <p class="meta">Python, FastAPI, SQLite, JWT</p>
+          <p style="font-size:0.9rem;color:#cbd5e1;margin-bottom:8px;">Authentication & Identity Provider with bcrypt hashing, JWT access/refresh token rotation, reuse detection, and logout-all.</p>
+          <a href="https://github.com/chandusri01/auth-idp-service" target="_blank">View on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>API Rate Limiter & Webhook Engine</h3>
+          <p class="meta">Python, FastAPI, SQLite, HTTPX</p>
+          <p style="font-size:0.9rem;color:#cbd5e1;margin-bottom:8px;">API key management, sliding window rate limiter (5 req/min), async webhook delivery with exponential backoff retry, and logs.</p>
+          <a href="https://github.com/chandusri01/rate-limiter-webhook-service" target="_blank">View on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>URL Shortener & Analytics</h3>
+          <p class="meta">Python, FastAPI, SQLite</p>
+          <p style="font-size:0.9rem;color:#cbd5e1;margin-bottom:8px;">Short code & custom alias generator with fast HTTP 307 redirects and click tracking analytics history.</p>
+          <a href="https://github.com/chandusri01/url-shortener-service" target="_blank">View on GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Technical Projects</h2>
+      <div class="card">
+        <h3>Ride Booking Service API</h3>
+        <p class="meta">Python, FastAPI, Docker, Redis, AWS EC2</p>
+        <ul>
+          <li>Architected a stateless microservices backend sustaining simulated workloads of 5,000 concurrent user sessions.</li>
+          <li>Integrated Zero-Trust auth using JWT & RBAC, reducing authorization overhead by 40% via Redis caching.</li>
+          <li>Validated endpoints with Pydantic schemas achieving 100% OpenAPI documentation compliance.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>DataStream Pro — Real-Time Telemetry Engine</h3>
+        <p class="meta">Apache Kafka, Apache Spark, Python, Redis</p>
+        <ul>
+          <li>Engineered an event-driven ingestion pipeline processing 50,000 events/sec with sub-200ms latency via Kafka partitioning.</li>
+          <li>Built distributed stream aggregation consumers with Spark Streaming and slashed DB read load by 60% using Redis caching.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>PayFlow Pro — Intelligent Fraud Detection Gateway</h3>
+        <p class="meta">Python, FastAPI, Scikit-Learn, Docker</p>
+        <ul>
+          <li>Developed an ACID-compliant payment gateway featuring idempotency keys to eliminate duplicate transactions.</li>
+          <li>Deployed an Isolation Forest anomaly detection model with sub-50ms inference latency, improving precision by 35%.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <p><strong>Languages:</strong> Java, Python, C++, SQL, Bash</p>
+        <p><strong>Frameworks:</strong> FastAPI, Flask, RESTful APIs, Spring Boot, Scikit-Learn</p>
+        <p><strong>Cloud & DevOps:</strong> AWS (EC2, S3), Docker, Git, GitHub Actions (CI/CD), Linux CLI</p>
+        <p><strong>Databases & Systems:</strong> PostgreSQL, MySQL, Redis, Apache Kafka, Apache Spark</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education, Honors & Certifications</h2>
+      <div class="card">
+        <h3>Malla Reddy Engineering College for Women</h3>
+        <p class="meta">B.Tech in Computer Science & Engineering &bull; CGPA: 8.2 / 10.0 &bull; Expected May 2027</p>
+        <ul>
+          <li><strong>Top 15 Finalist</strong>, MSME Innovation Challenge (Government of India, 2025) — selected from 100+ teams.</li>
+          <li><strong>Finalist</strong>, Smart India Hackathon (SIH) — led a 5-member team.</li>
+          <li><strong>Participant</strong>, International Hackathon (MRECW) — built prototype in 48 hours.</li>
+          <li><strong>Certifications:</strong> Cisco C & Python, Cybersecurity Awareness, Infosys Springboard (Python Clean Coding & Software Engineering ALM), Oracle Cloud Infrastructure ALM.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Kona Chandusri &bull; Built with HTML & CSS &bull; Hosted on GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
